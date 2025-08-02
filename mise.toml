@@ -1,0 +1,4 @@
+[tools]
+bun = "latest"
+foundry = "latest"
+node = "22"
